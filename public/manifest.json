@@ -1,0 +1,66 @@
+{
+  "short_name": "Floating Mouse",
+  "name": "شبیه‌ساز و کنترلر موس شناور موبایل - Floating Mouse",
+  "description": "اپلیکیشن کاربردی و هوشمند کنترل موس شناور، ترک‌پد لمسی و کنترلر جابجایی برای موبایل و تبلت",
+  "id": "floating-mouse-pwa",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#06b6d4",
+  "dir": "rtl",
+  "lang": "fa-IR",
+  "categories": [
+    "utilities",
+    "productivity",
+    "tools"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "صفحه اصلی کنترل موس شناور"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ترک پد و کنترل شناور موس"
+    }
+  ],
+  "prefer_related_applications": false
+}

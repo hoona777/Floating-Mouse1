@@ -1,0 +1,6 @@
+{
+  "name": "شبیه‌ساز موس موبایل (Mobile Mouse)",
+  "description": "An interactive mobile mouse simulator with floating cursor, trackpad, left and right click actions, scroll, and touch gestures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
