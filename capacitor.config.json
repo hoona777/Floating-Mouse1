@@ -1,0 +1,6 @@
+{
+  "appId": "com.floatingmouse.app",
+  "appName": "FloatingMouse",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
